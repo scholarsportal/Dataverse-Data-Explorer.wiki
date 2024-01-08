@@ -20,5 +20,16 @@
 
 ## Testing 
 ### Welcome Component
-[] Display H1, 'Welcome...'
-[] Display H1, 'Welcome...'
+1. Display H1, 'Welcome...' 
+2. Display input field for File ID
+3. Display input field for Site URL
+4. Display input field for API Key
+5. Display checkbox to Save Credentials
+6. Display button to search dataverse
+7. Display message under file ID if search button is clicked and input field is empty
+8. Display message under file ID if search button is clicked and input field is invalid
+9. Display message under site URL if search button is clicked and input field is invalid
+10. Display message under file ID if search button is clicked and file not found
+11. Display message under API Key if search button is clicked, checkbox selected, but input field empty
+11. API Key is saved to local storage if checkbox selected, all inputs are valid and search button clicked
+12. Display notification if file found, and API Key saved.
