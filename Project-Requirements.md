@@ -17,3 +17,8 @@
 * Should track users with Matomo
 * Should be able to change between French and English
 * Save the edited dataset to DataVerse
+
+## Testing 
+### Welcome Component
+[] Display H1, 'Welcome...'
+[] Display H1, 'Welcome...'
